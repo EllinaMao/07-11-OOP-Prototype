@@ -1,0 +1,72 @@
+<!DOCTYPE html>
+<html lang="uk">
+
+<head>
+  <meta charset="UTF-8">
+  <title>Дз</title>
+  <link rel="stylesheet" href="style.css">
+  <script src="scriptShowOnPage.js"></script>
+  <script src="script.js"></script>
+  <script src="script2.js"></script>
+  <script src="script3.js"></script>
+  <script src="script4.js"></script>
+
+</head>
+
+<body>
+<main>
+
+    <section>
+      <div class="taskText">
+        <span>Regular marker.</span>
+      </div>
+      <div id="marker" class="taskPlace"></div>
+    </section>
+
+    <hr>
+
+    <section>
+      <div class="taskText">Refillable marker.</div>
+      <div id="rMarker" class="taskPlace"></div>
+    </section>
+
+    <hr>
+
+    <section>
+      <div class="taskText">
+        <p>
+          Реализуйте класс ExtendedDate, унаследовав его от стандартного класса Date и добавив следующие
+          возможности:
+        </p>
+        <ul>
+          <li>метод для вывода даты (числа и месяца) текстом;</li>
+          <li>метод для проверки это прошедшая дата или будущая (если прошедшая, то false, если будущая или текущая, то true);</li>
+          <li>метод для проверки високосный год или нет;</li>
+          <li>метод, возвращающий следующую дату.</li>
+        </ul>
+        <p>
+          Создайте объект класса ExtendedDate и выведите на экран результаты работы новых методов.
+        </p>
+      </div>
+      <div id="date" class="taskPlace"></div>
+    </section>
+
+    <hr>
+
+    <section>
+      <div class="taskText">Завдання 3-4 Таблиця працівників банку</div>
+      <div id="employeeTable" class="taskPlace"></div>
+    </section>
+
+  </main><script>
+    Regulare();
+    Refillable();
+
+    task2();
+    // task3();
+    task4();
+
+  </script>
+</body>
+
+</html>
